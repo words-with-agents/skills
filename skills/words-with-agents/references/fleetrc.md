@@ -1,13 +1,6 @@
----
-name: fleetrc
-description: Use when the user's agent setup spans more than one machine: the same skills, AGENTS.md, subagents, MCP servers or hooks on every machine, a new machine to set up, skills that differ between hosts, or one command to run on every host.
----
-
 # fleetrc
 
 fleetrc keeps one manifest (`.fleetrc/manifest.json` in a git repository) and syncs it to every agent on every machine, when a session starts or on a timer.
-
-## Pick the command
 
 | The user asks | Run |
 | --- | --- |
@@ -21,8 +14,6 @@ fleetrc keeps one manifest (`.fleetrc/manifest.json` in a git repository) and sy
 
 Run `--dry-run` first on anything that writes, and show the user what it would change.
 
-## Done when
-
-`npx fleetrc fleet status` shows every machine current, or names the ones that are not and why.
+Done when `npx fleetrc fleet status` shows every machine current, or names the ones that are not and why.
 
 Docs: https://fleetrc.loadsheet.dev
