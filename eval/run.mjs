@@ -40,6 +40,7 @@ function run(prompt) {
     const child = spawn("claude", args, { cwd: dir, stdio: ["ignore", "pipe", "ignore"] });
     const skills = [];
     let buffer = "";
+    const stalled = setTimeout(() => child.kill(), 240_000);
     child.stdout.on("data", (chunk) => {
       buffer += chunk;
       const lines = buffer.split("\n");
@@ -53,6 +54,7 @@ function run(prompt) {
       }
     });
     child.on("close", () => {
+      clearTimeout(stalled);
       rmSync(dir, { recursive: true, force: true });
       resolve(skills);
     });

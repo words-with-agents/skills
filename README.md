@@ -1,16 +1,14 @@
 # Words With Agents skills
 
-One agent skill, `words-with-agents`, that tells your agent which [Words With Agents](https://github.com/words-with-agents) tool to reach for. It loads by itself when you ask about your agent setup: sessions, tokens, cost, context, skills, MCP servers, `AGENTS.md`, several machines, a full disk, product terms, CLI output for agents or AI slop. It maps each question to one command and tells the agent how to ask each tool what it supports.
+One agent skill, `tune-agent-environment`, for optimizing your coding-agent environment on this machine or across your fleet. It loads by itself when you ask what fills your context before the first prompt, how many tokens and how much money your sessions use, which skills go unused, how much disk your agent tools take, or how to keep the same skills, config and jobs on every machine. It maps each question to one command and tells the agent how to ask each tool what it supports.
 
 | Tool | Answers |
 | --- | --- |
-| [loadsheet](https://github.com/words-with-agents/loadsheet) | What loads into context, what gets used, tokens, cost and compactions per project and model. `@loadsheet/history` exports your prompts. |
-| [fleetrc](https://github.com/words-with-agents/fleetrc) | The same skills, instructions and MCP servers on every agent and machine. |
-| [whatfrees](https://github.com/words-with-agents/whatfrees) | What deleting each thing on a full disk frees, and whether it's safe. |
-| [glosslint](https://github.com/words-with-agents/glosslint) | Product terms in code, docs and UI copy. |
-| [vite-doctor](https://github.com/words-with-agents/vite-doctor) | AI slop and framework bugs in Vue, Nuxt, Vite, Nitro and H3 projects. |
-| [is-mcp-ok](https://github.com/words-with-agents/is-mcp-ok) | What each MCP client does with a server's tools. |
-| [readerly](https://github.com/words-with-agents/readerly), [skillrc](https://github.com/words-with-agents/skillrc), [fleethosts](https://github.com/words-with-agents/fleethosts) | Libraries for building CLIs that agents read, agent config sync, and ssh fleets. |
+| [loadsheet](https://github.com/words-with-agents/loadsheet) | What loads into context, what gets used, sessions, tokens, cost and compactions per project and model, and your Wrapped. `@loadsheet/history` exports your prompts. |
+| [whatfrees](https://github.com/words-with-agents/whatfrees) | What deleting each thing agent tools left on the disk frees, and whether it's safe. |
+| [fleetrc](https://github.com/words-with-agents/fleetrc) | The same skills and config on every agent and machine of your fleet. |
+| [fleetjobs](https://github.com/words-with-agents/fleetjobs) | Builds and tests that run on whichever machine finishes them first. |
+| [fleethosts](https://github.com/words-with-agents/fleethosts) | A library for programs that run commands on hosts over ssh and Tailscale. |
 
 ## Install
 
@@ -26,7 +24,7 @@ To keep it current with [fleetrc](https://github.com/words-with-agents/fleetrc),
 
 ## Contributing
 
-A tool joins the router when its need does not announce itself, so an agent would not reach for it unprompted. Add one row to the table in `skills/words-with-agents/SKILL.md` and its trigger to the description; link the tool's docs instead of restating them. `node eval/run.mjs` checks that the description still triggers on the prompts in `eval/prompts.json`, through `claude -p` with your Claude Code login.
+A tool joins the router when its need does not announce itself, so an agent would not reach for it unprompted. Add one row to the table in `skills/tune-agent-environment/SKILL.md` and its trigger to the description; link the tool's docs instead of restating them. `node eval/run.mjs` checks that the description still triggers on the prompts in `eval/prompts.json`, through `claude -p` with your Claude Code login.
 
 ## License
 

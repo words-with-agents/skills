@@ -11,6 +11,7 @@ loadsheet reads the session transcripts already on this machine (Claude Code, Co
 | What a skill pack weighs before installing it | `npx loadsheet <dir or GitHub URL>` |
 | Their recent prompts and each session's last reply | `npx @loadsheet/history --since 7d --out -` |
 | Their other machines too | `npx loadsheet --fleet` |
+| A recap of their last days with agents | `npx loadsheet wrapped` |
 
 Add `--json` for data you will process, and `--days <n>` for another window. `npx loadsheet usage query --help` lists every query id.
 
