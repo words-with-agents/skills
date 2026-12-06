@@ -1,0 +1,26 @@
+{
+  "skill": "pit-stop",
+  "trigger": [
+    "¿por qué mi agente gasta tantos tokens?",
+    "set up my skills on the new laptop",
+    "no space left on device when I run pnpm install, can you fix it?",
+    "which of my skills does Claude actually use?",
+    "how much did my Claude Code sessions cost this month, per project?",
+    "quiero optimizar mi entorno de agentes, ¿por dónde empiezo?",
+    "my agent's context is already half full before I type anything, why?",
+    "my AGENTS.md is huge, is it worth what it costs?",
+    "tengo tres máquinas y las skills son distintas en cada una, ¿cómo las sincronizo?",
+    "¿cuántas veces se compacta el contexto en mis sesiones?",
+    "how much disk do my agents' worktrees and caches take?",
+    "five agents run pnpm test on my laptop at once and everything crawls, what can I do?"
+  ],
+  "skip": [
+    "my MCP server's tools don't show up in Cursor, how do I debug it?",
+    "my MCP server returns a 500 when the agent calls its search tool, help me find out why",
+    "write a function that reverses a linked list in TypeScript",
+    "¿cuál es la capital de Australia?",
+    "how many tokens is the word 'hello' in the GPT-4 tokenizer?",
+    "rename the variable foo to count in this snippet: const foo = 1; console.log(foo)",
+    "add a Docker healthcheck to this Dockerfile: FROM node:22\nCMD node server.js"
+  ]
+}
