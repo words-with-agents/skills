@@ -1,6 +1,6 @@
 # Words With Agents skills
 
-One agent skill, `tune-agent-environment`, for optimizing your coding-agent environment on this machine or across your fleet. It loads by itself when you ask what fills your context before the first prompt, how many tokens and how much money your sessions use, which skills go unused, how much disk your agent tools take, or how to keep the same skills, config and jobs on every machine. It maps each question to one command and tells the agent how to ask each tool what it supports.
+One agent skill, `pit-stop`, for optimizing your coding-agent environment on this machine or across your fleet. It loads by itself when you ask what fills your context before the first prompt, how many tokens and how much money your sessions use, which skills go unused, how much disk your agent tools take, or how to keep the same skills, config and jobs on every machine. It maps each question to one command and tells the agent how to ask each tool what it supports.
 
 | Tool | Answers |
 | --- | --- |
@@ -24,7 +24,7 @@ To keep it current with [fleetrc](https://github.com/words-with-agents/fleetrc),
 
 ## Contributing
 
-A tool joins the router when its need does not announce itself, so an agent would not reach for it unprompted. Add one row to the table in `skills/tune-agent-environment/SKILL.md` and its trigger to the description; link the tool's docs instead of restating them. `node eval/run.mjs` checks that the description still triggers on the prompts in `eval/prompts.json`, through `claude -p` with your Claude Code login.
+A tool joins the router when its need does not announce itself, so an agent would not reach for it unprompted. Add one row to the table in `skills/pit-stop/SKILL.md` and its trigger to the description; link the tool's docs instead of restating them. `node eval/run.mjs` checks that the description still triggers on the prompts in `eval/prompts.json`, through `claude -p` with your Claude Code login.
 
 ## License
 

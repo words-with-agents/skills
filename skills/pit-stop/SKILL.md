@@ -1,5 +1,5 @@
 ---
-name: tune-agent-environment
+name: pit-stop
 description: 'Use when the user wants to optimize or inspect their coding-agent environment on this machine or across their fleet: what loads into context before the first prompt, instruction files like AGENTS.md and their cost, sessions, compactions, token and cost use, unused skills, a full disk or "no space left on device" (worktrees, caches, build output agent tools leave), agents slowing each other down with builds and tests, or the same skills, config and jobs on every machine, including setting up a new one.'
 ---
 
